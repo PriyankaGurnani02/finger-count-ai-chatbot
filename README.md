@@ -1,10 +1,10 @@
-# ✋ AI Finger Counting Chatbot
+# AI Finger Counting Chatbot
 
 This project is a beginner-friendly AI computer vision application that detects hand gestures and counts the number of fingers shown using Python.
 
 ---
 
-## 🚀 Features
+## Features
 
 - Real-time finger counting
 - Uses AI hand tracking
@@ -13,7 +13,7 @@ This project is a beginner-friendly AI computer vision application that detects 
 
 ---
 
-## 🧠 Technologies Used
+## Technologies Used
 
 - Python
 - OpenCV
@@ -21,4 +21,4 @@ This project is a beginner-friendly AI computer vision application that detects 
 
 ---
 
-## 📂 Project Structure
+## Project Structure
